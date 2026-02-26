@@ -1,0 +1,7 @@
+services:
+  notha:
+    build:
+      context: .
+      dockerfile: docker_images/app/Dockerfile.app
+    ports:
+      - "3001:3000"
